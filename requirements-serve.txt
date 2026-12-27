@@ -1,0 +1,6 @@
+# Lightweight runtime dependencies for FastAPI serving (torch CPU installed separately in Dockerfile/CI)
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.7
+PyYAML>=6.0
+numpy>=1.26,<3.0

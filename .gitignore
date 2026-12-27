@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Local env & secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Data & local DB artifacts
+data/raw/
+data/prepared/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+mlruns/
+mlartifacts/
+mlflow.db
+reports/
+release/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

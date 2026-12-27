@@ -1,0 +1,484 @@
+text_length,word_count,queue
+97,14,IT Support
+99,16,Customer Service
+91,15,Technical Support
+104,15,IT Support
+80,14,Product Support
+97,17,Technical Support
+106,15,IT Support
+95,17,Technical Support
+116,17,IT Support
+101,16,Product Support
+102,17,IT Support
+104,18,Returns and Exchanges
+86,13,Billing and Payments
+102,17,Returns and Exchanges
+94,15,Billing and Payments
+102,17,Returns and Exchanges
+104,17,Billing and Payments
+108,15,Product Support
+93,18,Billing and Payments
+104,17,Customer Service
+106,19,Customer Service
+94,14,Technical Support
+103,19,Product Support
+118,20,Customer Service
+124,17,IT Support
+101,14,IT Support
+92,13,IT Support
+101,16,Customer Service
+92,17,Technical Support
+109,18,IT Support
+98,17,Returns and Exchanges
+92,16,Customer Service
+87,14,Returns and Exchanges
+106,17,Returns and Exchanges
+101,18,Customer Service
+105,17,Customer Service
+114,18,Customer Service
+84,14,Product Support
+108,20,Billing and Payments
+95,15,Product Support
+97,15,Product Support
+99,17,Product Support
+96,17,Customer Service
+98,15,Technical Support
+109,18,Billing and Payments
+103,17,Product Support
+111,17,IT Support
+109,14,Customer Service
+101,17,Technical Support
+121,18,Billing and Payments
+105,14,Billing and Payments
+114,18,Customer Service
+98,16,Returns and Exchanges
+93,14,Product Support
+102,16,IT Support
+98,15,Returns and Exchanges
+107,17,IT Support
+99,15,Billing and Payments
+95,15,Returns and Exchanges
+96,15,Product Support
+118,20,Returns and Exchanges
+101,15,Returns and Exchanges
+94,13,Billing and Payments
+120,18,Product Support
+96,17,Product Support
+98,13,IT Support
+96,14,Customer Service
+108,17,IT Support
+115,16,IT Support
+107,19,Customer Service
+104,18,Customer Service
+99,14,Returns and Exchanges
+81,12,Technical Support
+104,18,Customer Service
+101,14,Product Support
+90,13,Technical Support
+113,15,IT Support
+107,16,Product Support
+96,15,Product Support
+107,16,Customer Service
+100,17,Customer Service
+115,20,Customer Service
+93,13,Customer Service
+99,17,Billing and Payments
+99,15,IT Support
+97,13,Technical Support
+92,18,Billing and Payments
+94,13,Billing and Payments
+111,19,Product Support
+111,16,Billing and Payments
+95,17,Product Support
+100,16,Billing and Payments
+100,18,Technical Support
+114,21,Customer Service
+91,16,Technical Support
+112,16,IT Support
+100,15,Product Support
+112,19,Billing and Payments
+107,18,Returns and Exchanges
+94,17,Customer Service
+94,15,Product Support
+86,15,Billing and Payments
+100,15,Product Support
+104,18,Billing and Payments
+102,14,Returns and Exchanges
+101,17,Product Support
+100,13,Technical Support
+107,19,Customer Service
+97,16,Returns and Exchanges
+90,15,Technical Support
+92,15,Product Support
+108,18,Customer Service
+101,15,Billing and Payments
+102,19,Customer Service
+93,13,IT Support
+100,14,Product Support
+102,18,Technical Support
+98,19,Customer Service
+93,14,Technical Support
+103,16,Returns and Exchanges
+109,18,Returns and Exchanges
+95,15,IT Support
+99,15,Product Support
+98,17,Billing and Payments
+94,18,Technical Support
+93,14,Billing and Payments
+96,17,Customer Service
+114,17,Returns and Exchanges
+116,18,Billing and Payments
+94,14,Product Support
+108,17,Returns and Exchanges
+95,15,IT Support
+111,17,Customer Service
+106,14,Technical Support
+110,19,Technical Support
+115,16,Customer Service
+95,14,Product Support
+89,14,Billing and Payments
+99,15,Product Support
+94,16,Product Support
+112,16,Billing and Payments
+104,17,Technical Support
+104,18,Technical Support
+109,16,Billing and Payments
+95,13,Technical Support
+98,17,Product Support
+99,16,Product Support
+99,17,Customer Service
+99,15,Technical Support
+92,14,Customer Service
+100,14,IT Support
+91,14,Returns and Exchanges
+94,15,Returns and Exchanges
+104,15,IT Support
+102,14,Customer Service
+88,12,IT Support
+104,16,Product Support
+103,15,Customer Service
+102,15,Product Support
+89,14,Returns and Exchanges
+110,17,Billing and Payments
+98,14,IT Support
+98,14,Product Support
+106,19,Returns and Exchanges
+85,14,Billing and Payments
+100,14,Product Support
+102,17,Customer Service
+105,17,Customer Service
+106,16,Billing and Payments
+104,16,Customer Service
+99,15,Returns and Exchanges
+97,20,Billing and Payments
+102,17,Billing and Payments
+96,14,IT Support
+103,16,Billing and Payments
+107,16,Technical Support
+109,17,Product Support
+107,16,Returns and Exchanges
+92,13,Technical Support
+108,17,Returns and Exchanges
+92,18,Technical Support
+110,18,Product Support
+94,15,Technical Support
+118,19,Returns and Exchanges
+97,19,Billing and Payments
+102,15,Technical Support
+81,13,Technical Support
+100,16,Customer Service
+101,17,Returns and Exchanges
+101,17,Billing and Payments
+95,14,Returns and Exchanges
+101,16,IT Support
+121,20,Returns and Exchanges
+83,16,Billing and Payments
+88,14,Returns and Exchanges
+115,21,Returns and Exchanges
+106,16,Customer Service
+106,15,Customer Service
+117,18,Returns and Exchanges
+112,18,Customer Service
+94,17,IT Support
+96,14,Technical Support
+95,14,IT Support
+78,11,Technical Support
+96,13,Customer Service
+116,19,Returns and Exchanges
+103,16,Technical Support
+105,14,Returns and Exchanges
+94,15,Product Support
+91,16,Technical Support
+88,15,Product Support
+101,15,Technical Support
+94,12,IT Support
+97,16,Technical Support
+104,15,Customer Service
+97,16,Customer Service
+113,20,Returns and Exchanges
+97,17,Billing and Payments
+115,16,Returns and Exchanges
+103,15,Product Support
+99,14,Technical Support
+97,15,Product Support
+96,15,Product Support
+86,13,Product Support
+102,15,Technical Support
+107,15,IT Support
+96,18,Customer Service
+101,17,Billing and Payments
+110,18,Technical Support
+106,16,Product Support
+109,17,IT Support
+108,15,Customer Service
+105,18,Technical Support
+106,18,Technical Support
+108,17,Product Support
+99,15,Billing and Payments
+92,17,Product Support
+116,18,Customer Service
+114,18,Product Support
+105,17,Product Support
+98,14,IT Support
+99,16,IT Support
+105,15,IT Support
+106,16,Technical Support
+104,15,Product Support
+93,16,Returns and Exchanges
+98,16,IT Support
+116,19,Technical Support
+106,14,Billing and Payments
+98,18,Billing and Payments
+99,17,Technical Support
+118,17,Product Support
+102,15,Billing and Payments
+100,17,Billing and Payments
+95,14,IT Support
+106,16,Returns and Exchanges
+105,16,Returns and Exchanges
+108,18,Customer Service
+91,19,Billing and Payments
+105,17,Billing and Payments
+101,15,Returns and Exchanges
+103,15,IT Support
+102,18,Product Support
+95,17,Customer Service
+85,13,Product Support
+85,13,IT Support
+102,15,IT Support
+89,13,Returns and Exchanges
+106,15,Product Support
+92,14,Technical Support
+110,18,Customer Service
+105,16,Customer Service
+93,14,Product Support
+95,18,Customer Service
+93,15,Technical Support
+106,15,Billing and Payments
+100,14,Customer Service
+95,16,Billing and Payments
+95,14,Product Support
+109,17,IT Support
+105,18,Returns and Exchanges
+93,17,Billing and Payments
+109,18,Returns and Exchanges
+108,17,Billing and Payments
+96,17,Customer Service
+105,17,Returns and Exchanges
+108,16,Customer Service
+93,13,Technical Support
+85,15,Technical Support
+93,15,Technical Support
+111,17,Billing and Payments
+112,18,Returns and Exchanges
+104,15,Technical Support
+80,12,Product Support
+101,16,Billing and Payments
+96,17,Technical Support
+105,19,Customer Service
+103,16,Customer Service
+99,17,Returns and Exchanges
+105,16,Technical Support
+100,16,Technical Support
+99,15,Billing and Payments
+104,17,Product Support
+107,18,Product Support
+94,16,Technical Support
+105,17,Technical Support
+106,16,Returns and Exchanges
+87,15,Technical Support
+100,19,Billing and Payments
+102,17,Product Support
+105,20,Customer Service
+100,17,Technical Support
+93,14,Product Support
+108,18,Returns and Exchanges
+95,16,Product Support
+97,15,Returns and Exchanges
+107,19,Billing and Payments
+83,14,Technical Support
+99,17,IT Support
+96,13,Product Support
+109,21,Customer Service
+86,15,Technical Support
+99,16,Billing and Payments
+99,16,Billing and Payments
+89,14,IT Support
+101,17,Returns and Exchanges
+109,15,IT Support
+112,18,IT Support
+96,16,Technical Support
+105,19,IT Support
+106,15,IT Support
+105,20,Billing and Payments
+112,18,Returns and Exchanges
+107,16,Billing and Payments
+93,17,IT Support
+119,16,Product Support
+93,14,Technical Support
+83,15,Technical Support
+84,17,Customer Service
+97,16,Returns and Exchanges
+111,17,Technical Support
+95,17,Billing and Payments
+104,18,Customer Service
+99,16,Product Support
+95,15,IT Support
+106,19,Returns and Exchanges
+106,19,Billing and Payments
+83,13,Technical Support
+103,17,Product Support
+90,14,Billing and Payments
+101,17,Returns and Exchanges
+99,15,Customer Service
+91,14,Billing and Payments
+107,19,Product Support
+106,18,Technical Support
+94,14,Billing and Payments
+98,17,Billing and Payments
+111,16,Customer Service
+100,15,IT Support
+104,15,IT Support
+115,15,IT Support
+98,17,Returns and Exchanges
+100,13,IT Support
+97,15,IT Support
+87,13,Billing and Payments
+104,16,Customer Service
+112,18,Product Support
+97,15,Technical Support
+103,15,Returns and Exchanges
+115,17,Customer Service
+104,17,Returns and Exchanges
+85,13,Billing and Payments
+104,14,Returns and Exchanges
+92,16,Customer Service
+103,18,Customer Service
+121,18,Product Support
+112,17,Returns and Exchanges
+83,12,IT Support
+83,14,IT Support
+90,14,Returns and Exchanges
+109,18,Billing and Payments
+96,16,Returns and Exchanges
+104,17,Returns and Exchanges
+98,15,Product Support
+98,14,Customer Service
+84,13,Billing and Payments
+98,13,Returns and Exchanges
+84,13,IT Support
+111,17,IT Support
+95,15,Technical Support
+100,16,IT Support
+105,17,Customer Service
+93,15,Technical Support
+88,13,Technical Support
+97,16,Returns and Exchanges
+111,16,IT Support
+98,16,Customer Service
+100,15,IT Support
+86,12,IT Support
+109,18,Returns and Exchanges
+96,16,Product Support
+104,14,Product Support
+106,15,Billing and Payments
+101,16,Product Support
+109,19,Customer Service
+104,16,Product Support
+98,17,Technical Support
+102,15,Returns and Exchanges
+101,17,Customer Service
+101,16,Technical Support
+88,13,Product Support
+111,18,Returns and Exchanges
+86,16,Customer Service
+118,16,Technical Support
+86,11,IT Support
+98,15,Billing and Payments
+96,16,Billing and Payments
+113,18,IT Support
+101,15,Technical Support
+103,16,Product Support
+97,16,Returns and Exchanges
+99,17,IT Support
+98,16,IT Support
+98,15,Customer Service
+96,15,IT Support
+96,15,Billing and Payments
+102,14,IT Support
+80,13,Product Support
+100,15,Returns and Exchanges
+106,18,Billing and Payments
+86,17,Billing and Payments
+109,16,Technical Support
+114,17,IT Support
+97,18,Customer Service
+99,16,Returns and Exchanges
+111,18,IT Support
+110,15,IT Support
+100,14,IT Support
+97,18,Customer Service
+87,15,Customer Service
+106,21,Customer Service
+100,14,Technical Support
+103,17,Returns and Exchanges
+111,17,Technical Support
+97,15,IT Support
+98,18,Billing and Payments
+94,13,IT Support
+107,19,Customer Service
+94,17,Billing and Payments
+99,16,Billing and Payments
+105,15,Technical Support
+101,16,Customer Service
+99,16,Billing and Payments
+108,18,Returns and Exchanges
+96,15,Technical Support
+102,15,Billing and Payments
+100,16,Technical Support
+82,14,Customer Service
+100,14,Billing and Payments
+108,19,Returns and Exchanges
+111,18,Customer Service
+84,13,Returns and Exchanges
+106,17,Returns and Exchanges
+98,17,Billing and Payments
+110,19,Returns and Exchanges
+109,16,IT Support
+109,18,IT Support
+105,17,Product Support
+94,13,Technical Support
+102,17,Product Support
+91,15,Billing and Payments
+88,15,Technical Support
+98,14,IT Support
+106,18,Technical Support
+95,16,Returns and Exchanges
+86,14,Customer Service
+104,15,IT Support
+99,16,Billing and Payments
+121,17,IT Support
+104,15,Returns and Exchanges
+112,16,Returns and Exchanges
+104,14,IT Support
+102,15,Returns and Exchanges

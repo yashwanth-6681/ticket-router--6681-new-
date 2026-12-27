@@ -1,0 +1,8 @@
+{
+  "model": "tfidf_logreg",
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "train_samples": 483,
+  "test_samples": 139,
+  "num_classes": 6
+}

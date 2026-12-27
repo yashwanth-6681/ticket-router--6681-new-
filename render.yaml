@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: ticketrouter-api-6681
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: TICKETROUTER_CORS_ORIGINS
+        value: https://ticketrouter-frontend-6681.onrender.com
+      - key: TICKETROUTER_CONFIDENCE_THRESHOLD
+        value: "0.60"
+
+  - type: web
+    name: ticketrouter-frontend-6681
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://ticketrouter-api-6681.onrender.com

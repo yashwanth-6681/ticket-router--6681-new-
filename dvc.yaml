@@ -1,0 +1,48 @@
+stages:
+  prepare:
+    cmd: python -m src.prepare
+    deps:
+      - src/prepare.py
+    params:
+      - data
+    outs:
+      - data/prepared/train.csv
+      - data/prepared/val.csv
+      - data/prepared/test.csv
+      - reference_monitoring.csv
+
+  baseline:
+    cmd: python -m src.baseline
+    deps:
+      - src/baseline.py
+      - src/tracking.py
+      - data/prepared/train.csv
+      - data/prepared/test.csv
+    params:
+      - data.random_seed
+      - baseline
+    metrics:
+      - metrics/baseline.json:
+          cache: false
+
+  train:
+    cmd: python -m src.train
+    deps:
+      - src/train.py
+      - src/features.py
+      - src/model.py
+      - src/tracking.py
+      - data/prepared/train.csv
+      - data/prepared/val.csv
+      - data/prepared/test.csv
+    params:
+      - data.random_seed
+      - features
+      - train
+    outs:
+      - models/model.pt
+      - models/featurizer.json
+      - models/config.json
+    metrics:
+      - metrics/fasttext.json:
+          cache: false

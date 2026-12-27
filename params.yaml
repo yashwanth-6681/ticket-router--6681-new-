@@ -1,0 +1,40 @@
+data:
+  dataset_name: "Tobi-Bueck/customer-support-tickets"
+  language: "en"
+  num_queues: 6
+  test_size: 0.2
+  val_size: 0.1
+  random_seed: 42
+  min_text_length: 10
+  queues:
+    - "Technical Support"
+    - "Customer Service"
+    - "Billing and Payments"
+    - "Product Support"
+    - "IT Support"
+    - "Returns and Exchanges"
+
+features:
+  max_vocab_size: 30000
+  min_freq: 2
+  use_bigrams: true
+  bigram_buckets: 50000
+  max_length: 256
+
+baseline:
+  ngram_range: [1, 2]
+  max_features: 25000
+  C: 2.0
+  max_iter: 1000
+
+train:
+  embedding_dim: 50
+  epochs: 10
+  learning_rate: 0.5
+  batch_size: 32
+  dropout: 0.1
+  weight_decay: 0.0
+  model_version: "fasttext-v1.0.0"
+
+serving:
+  confidence_threshold: 0.60

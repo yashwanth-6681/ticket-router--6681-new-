@@ -1,0 +1,49 @@
+name: TicketRouter Drift Monitoring
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  monitor:
+    name: Evidently drift monitoring
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install monitoring dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-monitor.txt
+
+      - name: Run drift monitoring
+        env:
+          TICKETROUTER_API_URL: ${{ vars.TICKETROUTER_API_URL }}
+        run: |
+          if [ -z "$TICKETROUTER_API_URL" ]; then
+            echo "TICKETROUTER_API_URL repository variable is not set yet." >> "$GITHUB_STEP_SUMMARY"
+            echo "Set it under Settings -> Secrets and variables -> Actions -> Variables after deploying to Render." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python -m src.monitor
+          {
+            echo "## TicketRouter Drift Monitoring Summary"
+            echo ""
+            echo "API URL: \`$TICKETROUTER_API_URL\`"
+            echo '```json'
+            cat reports/drift_summary.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload drift reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: drift-reports
+          path: reports/
+          if-no-files-found: ignore

@@ -1,0 +1,16 @@
+{
+  "model_version": "fasttext-v1.0.0",
+  "labels": [
+    "Billing and Payments",
+    "Customer Service",
+    "IT Support",
+    "Product Support",
+    "Returns and Exchanges",
+    "Technical Support"
+  ],
+  "vocab_size": 54628,
+  "embedding_dim": 50,
+  "num_classes": 6,
+  "dropout": 0.1,
+  "confidence_threshold": 0.6
+}

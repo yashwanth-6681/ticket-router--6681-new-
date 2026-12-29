@@ -5,7 +5,7 @@ pandas>=2.0,<3.0
 scikit-learn>=1.4
 PyYAML>=6.0
 datasets>=2.18
-mlflow>=2.12
+mlflow==2.22.0
 dvc>=3.48
 evidently==0.7.23
 pytest>=8.0

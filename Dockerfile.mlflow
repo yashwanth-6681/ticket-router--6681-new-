@@ -1,0 +1,15 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+
+RUN pip install --no-cache-dir "mlflow==2.22.0" "PyYAML>=6.0"
+
+COPY params.yaml ./params.yaml
+COPY metrics/ ./metrics/
+COPY models/ ./models/
+COPY mlflow_start.py ./mlflow_start.py
+
+CMD ["python", "mlflow_start.py"]
